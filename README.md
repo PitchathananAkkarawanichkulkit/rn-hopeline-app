@@ -1,50 +1,19 @@
-# Welcome to your Expo app 👋
+# 💜 Hopeline Authentication UI
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+โปรเจกต์สร้างหน้าต่างลงทะเบียนและเข้าสู่ระบบ (Authentication UI) สำหรับแอปพลิเคชันมือถือ ดีไซน์มีความทันสมัย สะอาดตา (Minimalist) คุมโทนสีม่วง-ขาว พัฒนาด้วย **React Native (Expo)**
 
-## Get started
+## ✨ ฟีเจอร์หลัก (Features)
+- 🔐 **ระบบหน้าจอเข้าสู่ระบบ (Sign In):** พร้อมช่องกรอก Email และ Password
+- 📝 **ระบบหน้าจอสร้างบัญชี (Sign Up):** รองรับการกรอกข้อมูลยืนยันรหัสผ่าน (Confirm Password)
+- 🔗 **Social Login Buttons:** ออกแบบปุ่มรองรับการเชื่อมต่อกับผู้ให้บริการภายนอก (Google, Facebook, X/Twitter)
+- 🔄 **Smooth Navigation:** สามารถกดสลับไปมาระหว่างหน้า Sign In และ Sign Up ได้อย่างลื่นไหล
+- 📱 **Responsive Design:** ออกแบบด้วย `KeyboardAvoidingView` และ `ScrollView` ป้องกันปัญหาคีย์บอร์ดบังหน้าจอเมื่อพิมพ์ข้อมูล
 
-1. Install dependencies
+## 📸 ภาพหน้าจอ (Screenshots)
 
-   ```bash
-   npm install
-   ```
+| หน้า Splash Screen | หน้า Sign In | หน้า Sign Up |
+| :---: | :---: | :---: |
+|<img width="200"  alt="6748_0" src="https://github.com/user-attachments/assets/61707a82-e2cb-4a92-9e42-6fe693f7647e" />|<img width="200"  alt="6749_0" src="https://github.com/user-attachments/assets/71b94ec9-0339-4a65-aa5a-49aba8159a75" />|<img width="200"  alt="6750_0" src="https://github.com/user-attachments/assets/541fd615-e051-492f-8e89-7eb9ed53deb7" />|
 
-2. Start the app
 
-   ```bash
-   npx expo start
-   ```
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
